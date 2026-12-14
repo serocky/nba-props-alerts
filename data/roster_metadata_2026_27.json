@@ -1,10 +1,10 @@
 {
   "status": "VERIFIED_30_TEAMS_FROM_ESPN",
   "season_end": 2027,
-  "fetched_at_utc": "2026-12-13T04:24:18+00:00",
+  "fetched_at_utc": "2026-12-14T03:46:19+00:00",
   "teams": 30,
-  "players": 529,
-  "roster_sha256": "10a483644c57e8964856bbf39b268f101c975b1b8f3b4659ed68bc236b78dfc4",
+  "players": 530,
+  "roster_sha256": "6d58a25ac05eb02f81ceb3fe9430c4eab335a8d546b6ca6a48a997a761997fec",
   "source": "ESPN public roster endpoint (unofficial; may change)",
   "warning": "Roster ≠ confirmation of game availability; verify injuries separately."
 }
