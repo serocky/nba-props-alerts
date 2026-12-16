@@ -1,7 +1,7 @@
 {
   "status": "VERIFIED_30_TEAMS_FROM_ESPN",
   "season_end": 2027,
-  "fetched_at_utc": "2026-12-16T05:56:14+00:00",
+  "fetched_at_utc": "2026-12-16T21:03:01+00:00",
   "teams": 30,
   "players": 530,
   "roster_sha256": "6d58a25ac05eb02f81ceb3fe9430c4eab335a8d546b6ca6a48a997a761997fec",
