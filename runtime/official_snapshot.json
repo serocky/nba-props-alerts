@@ -8,7 +8,7 @@
       "player": "Jrue Holiday",
       "status": "QUESTIONABLE",
       "reason": "Injury/Illness - Left Shoulder Strain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|por@cha|portland trail blazers|vit krejci": {
       "game_date": "2026-12-19",
@@ -17,7 +17,7 @@
       "player": "Vit Krejci",
       "status": "OUT",
       "reason": "Injury/Illness - Left Ankle Fracture",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|por@cha|portland trail blazers|damian lillard": {
       "game_date": "2026-12-19",
@@ -26,7 +26,7 @@
       "player": "Damian Lillard",
       "status": "OUT",
       "reason": "Management",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|por@cha|portland trail blazers|shaedon sharpe": {
       "game_date": "2026-12-19",
@@ -35,7 +35,7 @@
       "player": "Shaedon Sharpe",
       "status": "OUT",
       "reason": "Surgery",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|por@cha|portland trail blazers|john tonje": {
       "game_date": "2026-12-19",
@@ -44,7 +44,7 @@
       "player": "John Tonje",
       "status": "OUT",
       "reason": "G League - Two-Way",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|por@cha|portland trail blazers|hansen yang": {
       "game_date": "2026-12-19",
@@ -53,7 +53,7 @@
       "player": "Hansen Yang",
       "status": "QUESTIONABLE",
       "reason": "Injury/Illness - Left Ankle Sprain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|por@cha|portland trail blazers|chris youngblood": {
       "game_date": "2026-12-19",
@@ -62,16 +62,133 @@
       "player": "Chris Youngblood",
       "status": "OUT",
       "reason": "G League - Two-Way",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|por@cha|charlotte hornets|michael ajayi": {
+      "game_date": "2026-12-19",
+      "matchup": "POR@CHA",
+      "team": "Charlotte Hornets",
+      "player": "Michael Ajayi",
+      "status": "OUT",
+      "reason": "G League - Two-Way",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|por@cha|charlotte hornets|kylan boswell": {
+      "game_date": "2026-12-19",
+      "matchup": "POR@CHA",
+      "team": "Charlotte Hornets",
+      "player": "Kylan Boswell",
+      "status": "OUT",
+      "reason": "G League - Two-Way",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|por@cha|charlotte hornets|pj hall": {
+      "game_date": "2026-12-19",
+      "matchup": "POR@CHA",
+      "team": "Charlotte Hornets",
+      "player": "PJ Hall",
+      "status": "OUT",
+      "reason": "G League - Two-Way",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|por@cha|charlotte hornets|kon knueppel": {
+      "game_date": "2026-12-19",
+      "matchup": "POR@CHA",
+      "team": "Charlotte Hornets",
+      "player": "Kon Knueppel",
+      "status": "OUT",
+      "reason": "Injury/Illness - Left Hamstring Strain",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|por@cha|charlotte hornets|liam mcneeley": {
+      "game_date": "2026-12-19",
+      "matchup": "POR@CHA",
+      "team": "Charlotte Hornets",
+      "player": "Liam McNeeley",
+      "status": "OUT",
+      "reason": "G League - On Assignment",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|por@cha|charlotte hornets|brandon miller": {
+      "game_date": "2026-12-19",
+      "matchup": "POR@CHA",
+      "team": "Charlotte Hornets",
+      "player": "Brandon Miller",
+      "status": "PROBABLE",
+      "reason": "symptoms",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|por@cha|charlotte hornets|hannes steinbach": {
+      "game_date": "2026-12-19",
+      "matchup": "POR@CHA",
+      "team": "Charlotte Hornets",
+      "player": "Hannes Steinbach",
+      "status": "OUT",
+      "reason": "G League - On Assignment",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|orl@atl|orlando magic|paolo banchero": {
+      "game_date": "2026-12-19",
+      "matchup": "ORL@ATL",
+      "team": "Orlando Magic",
+      "player": "Paolo Banchero",
+      "status": "OUT",
+      "reason": "Sprain",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|orl@atl|orlando magic|wendell carter jr.": {
+      "game_date": "2026-12-19",
+      "matchup": "ORL@ATL",
+      "team": "Orlando Magic",
+      "player": "Wendell Carter Jr.",
+      "status": "QUESTIONABLE",
+      "reason": "Injury/Illness - Left Ankle Sprain",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|orl@atl|orlando magic|jonathan isaac": {
+      "game_date": "2026-12-19",
+      "matchup": "ORL@ATL",
+      "team": "Orlando Magic",
+      "player": "Jonathan Isaac",
+      "status": "OUT",
+      "reason": "Management",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|orl@atl|orlando magic|izaiyah nelson": {
+      "game_date": "2026-12-19",
+      "matchup": "ORL@ATL",
+      "team": "Orlando Magic",
+      "player": "Izaiyah Nelson",
+      "status": "OUT",
+      "reason": "recovery",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|orl@atl|orlando magic|noah penda": {
+      "game_date": "2026-12-19",
+      "matchup": "ORL@ATL",
+      "team": "Orlando Magic",
+      "player": "Noah Penda",
+      "status": "OUT",
+      "reason": "hamstring",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|orl@atl|orlando magic|franz wagner": {
+      "game_date": "2026-12-19",
+      "matchup": "ORL@ATL",
+      "team": "Orlando Magic",
+      "player": "Franz Wagner",
+      "status": "OUT",
+      "reason": "Injury/Illness - Left Ankle Sprain",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|orl@atl|atlanta hawks|rafael castro": {
       "game_date": "2026-12-19",
       "matchup": "ORL@ATL",
       "team": "Atlanta Hawks",
       "player": "Rafael Castro",
-      "status": "QUESTIONABLE",
+      "status": "DOUBTFUL",
       "reason": "G League - Two-Way",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|orl@atl|atlanta hawks|mouhamed gueye": {
       "game_date": "2026-12-19",
@@ -80,7 +197,7 @@
       "player": "Mouhamed Gueye",
       "status": "OUT",
       "reason": "Injury/Illness - Left Foot Fracture",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|orl@atl|atlanta hawks|jalen johnson": {
       "game_date": "2026-12-19",
@@ -89,7 +206,7 @@
       "player": "Jalen Johnson",
       "status": "OUT",
       "reason": "Injury/Illness - Right Ankle Sprain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|orl@atl|atlanta hawks|cj mccollum": {
       "game_date": "2026-12-19",
@@ -98,7 +215,7 @@
       "player": "CJ McCollum",
       "status": "OUT",
       "reason": "Injury/Illness - Left Calf Strain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|orl@atl|atlanta hawks|asa newell": {
       "game_date": "2026-12-19",
@@ -107,7 +224,7 @@
       "player": "Asa Newell",
       "status": "OUT",
       "reason": "Injury/Illness - Left Great Toe Surgery",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|orl@atl|atlanta hawks|henri veesaar": {
       "game_date": "2026-12-19",
@@ -116,7 +233,7 @@
       "player": "Henri Veesaar",
       "status": "OUT",
       "reason": "Surgery",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|orl@atl|atlanta hawks|aaron wiggins": {
       "game_date": "2026-12-19",
@@ -124,26 +241,116 @@
       "team": "Atlanta Hawks",
       "player": "Aaron Wiggins",
       "status": "OUT",
-      "reason": "Injury/Illness - Left Achilles Tendinitis",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "reason": "/ Tendinopathy",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|chi@dal|chicago bulls|tobe awaka": {
+      "game_date": "2026-12-19",
+      "matchup": "CHI@DAL",
+      "team": "Chicago Bulls",
+      "player": "Tobe Awaka",
+      "status": "OUT",
+      "reason": "G League - Two-Way",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|chi@dal|chicago bulls|noa essengue": {
+      "game_date": "2026-12-19",
+      "matchup": "CHI@DAL",
+      "team": "Chicago Bulls",
+      "player": "Noa Essengue",
+      "status": "QUESTIONABLE",
+      "reason": "Injury/Illness - Left Pelvic Contusion",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|chi@dal|chicago bulls|josh giddey": {
+      "game_date": "2026-12-19",
+      "matchup": "CHI@DAL",
+      "team": "Chicago Bulls",
+      "player": "Josh Giddey",
+      "status": "PROBABLE",
+      "reason": "Inflammation / Soreness",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|chi@dal|chicago bulls|tre jones": {
+      "game_date": "2026-12-19",
+      "matchup": "CHI@DAL",
+      "team": "Chicago Bulls",
+      "player": "Tre Jones",
+      "status": "QUESTIONABLE",
+      "reason": "Injury/Illness - Illness",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|chi@dal|chicago bulls|drew peterson": {
+      "game_date": "2026-12-19",
+      "matchup": "CHI@DAL",
+      "team": "Chicago Bulls",
+      "player": "Drew Peterson",
+      "status": "OUT",
+      "reason": "G League - On Assignment",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|chi@dal|chicago bulls|norman powell": {
+      "game_date": "2026-12-19",
+      "matchup": "CHI@DAL",
+      "team": "Chicago Bulls",
+      "player": "Norman Powell",
+      "status": "QUESTIONABLE",
+      "reason": "Injury/Illness - Illness",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|chi@dal|chicago bulls|jaylin sellers": {
+      "game_date": "2026-12-19",
+      "matchup": "CHI@DAL",
+      "team": "Chicago Bulls",
+      "player": "Jaylin Sellers",
+      "status": "OUT",
+      "reason": "G League - On Assignment",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|chi@dal|chicago bulls|jalen smith": {
+      "game_date": "2026-12-19",
+      "matchup": "CHI@DAL",
+      "team": "Chicago Bulls",
+      "player": "Jalen Smith",
+      "status": "DOUBTFUL",
+      "reason": "Soreness",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|chi@dal|chicago bulls|patrick williams": {
+      "game_date": "2026-12-19",
+      "matchup": "CHI@DAL",
+      "team": "Chicago Bulls",
+      "player": "Patrick Williams",
+      "status": "PROBABLE",
+      "reason": "Injury/Illness - Right Hamstring Strain",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|chi@dal|chicago bulls|caleb wilson": {
+      "game_date": "2026-12-19",
+      "matchup": "CHI@DAL",
+      "team": "Chicago Bulls",
+      "player": "Caleb Wilson",
+      "status": "OUT",
+      "reason": "Fracture",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|chi@dal|dallas mavericks|tarik biberovic": {
       "game_date": "2026-12-19",
       "matchup": "CHI@DAL",
       "team": "Dallas Mavericks",
       "player": "Tarik Biberovic",
-      "status": "DOUBTFUL",
+      "status": "OUT",
       "reason": "Injury/Illness - Right Heel Bursitis",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|chi@dal|dallas mavericks|sergio de larrea": {
       "game_date": "2026-12-19",
       "matchup": "CHI@DAL",
       "team": "Dallas Mavericks",
       "player": "Sergio de Larrea",
-      "status": "QUESTIONABLE",
+      "status": "DOUBTFUL",
       "reason": "Injury/Illness - Right Knee Sprain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|chi@dal|dallas mavericks|jett howard": {
       "game_date": "2026-12-19",
@@ -152,7 +359,7 @@
       "player": "Jett Howard",
       "status": "OUT",
       "reason": "Injury/Illness - Right Knee Sprain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|chi@dal|dallas mavericks|kyrie irving": {
       "game_date": "2026-12-19",
@@ -161,7 +368,16 @@
       "player": "Kyrie Irving",
       "status": "OUT",
       "reason": "Management",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|chi@dal|dallas mavericks|tobi lawal": {
+      "game_date": "2026-12-19",
+      "matchup": "CHI@DAL",
+      "team": "Dallas Mavericks",
+      "player": "Tobi Lawal",
+      "status": "DOUBTFUL",
+      "reason": "G League - Two-Way",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|chi@dal|dallas mavericks|dereck lively ii": {
       "game_date": "2026-12-19",
@@ -170,7 +386,7 @@
       "player": "Dereck Lively II",
       "status": "OUT",
       "reason": "Injury/Illness - Right Foot Surgery",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|chi@dal|dallas mavericks|caleb martin": {
       "game_date": "2026-12-19",
@@ -179,7 +395,7 @@
       "player": "Caleb Martin",
       "status": "AVAILABLE",
       "reason": "Injury/Illness - Right Thumb Splint",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|chi@dal|dallas mavericks|p.j. washington": {
       "game_date": "2026-12-19",
@@ -188,7 +404,7 @@
       "player": "P.J. Washington",
       "status": "OUT",
       "reason": "Sprain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|lal@den|denver nuggets|trevon brazile": {
       "game_date": "2026-12-19",
@@ -197,34 +413,52 @@
       "player": "Trevon Brazile",
       "status": "OUT",
       "reason": "Injury/Illness - Right Thumb Sprain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|lal@den|denver nuggets|kris dunn": {
       "game_date": "2026-12-19",
       "matchup": "LAL@DEN",
       "team": "Denver Nuggets",
       "player": "Kris Dunn",
-      "status": "QUESTIONABLE",
+      "status": "AVAILABLE",
       "reason": "Trade Pending",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|lal@den|denver nuggets|rui hachimura": {
       "game_date": "2026-12-19",
       "matchup": "LAL@DEN",
       "team": "Denver Nuggets",
       "player": "Rui Hachimura",
-      "status": "QUESTIONABLE",
+      "status": "AVAILABLE",
       "reason": "Trade Pending",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|lal@den|denver nuggets|daron holmes ii": {
+      "game_date": "2026-12-19",
+      "matchup": "LAL@DEN",
+      "team": "Denver Nuggets",
+      "player": "DaRon Holmes II",
+      "status": "OUT",
+      "reason": "G League - On Assignment",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    "2026-12-19|lal@den|denver nuggets|bryce hopkins": {
+      "game_date": "2026-12-19",
+      "matchup": "LAL@DEN",
+      "team": "Denver Nuggets",
+      "player": "Bryce Hopkins",
+      "status": "OUT",
+      "reason": "G League - Two-Way",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|lal@den|denver nuggets|derrick jones jr.": {
       "game_date": "2026-12-19",
       "matchup": "LAL@DEN",
       "team": "Denver Nuggets",
       "player": "Derrick Jones Jr.",
-      "status": "QUESTIONABLE",
+      "status": "AVAILABLE",
       "reason": "Trade Pending",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     },
     "2026-12-19|lal@den|denver nuggets|cam whitmore": {
       "game_date": "2026-12-19",
@@ -233,7 +467,7 @@
       "player": "Cam Whitmore",
       "status": "OUT",
       "reason": "G League - Two-Way",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     }
   },
   "by_person": {
@@ -297,7 +531,7 @@
     "utah jazz|jusuf nurkic": "QUESTIONABLE",
     "memphis grizzlies|isaiah stewart": "AVAILABLE",
     "dallas mavericks|santi aldama": "AVAILABLE",
-    "dallas mavericks|tarik biberovic": "DOUBTFUL",
+    "dallas mavericks|tarik biberovic": "OUT",
     "dallas mavericks|dereck lively ii": "OUT",
     "dallas mavericks|caleb martin": "AVAILABLE",
     "dallas mavericks|jett howard": "OUT",
@@ -338,7 +572,7 @@
     "memphis grizzlies|javon small": "OUT",
     "denver nuggets|spencer jones": "OUT",
     "denver nuggets|julian strawther": "OUT",
-    "chicago bulls|josh giddey": "AVAILABLE",
+    "chicago bulls|josh giddey": "PROBABLE",
     "indiana pacers|ben sheppard": "OUT",
     "new york knicks|jaden akins": "OUT",
     "new york knicks|kevin mccullar jr.": "OUT",
@@ -361,7 +595,7 @@
     "phoenix suns|oso ighodaro": "AVAILABLE",
     "miami heat|pelle larsson": "AVAILABLE",
     "charlotte hornets|christian anderson": "AVAILABLE",
-    "chicago bulls|noa essengue": "OUT",
+    "chicago bulls|noa essengue": "QUESTIONABLE",
     "houston rockets|fred vanvleet": "OUT",
     "orlando magic|paolo banchero": "OUT",
     "dallas mavericks|max christie": "AVAILABLE",
@@ -371,7 +605,7 @@
     "dallas mavericks|zaccharie risacher": "AVAILABLE",
     "houston rockets|marcus smart": "OUT",
     "new orleans pelicans|yves missi": "PROBABLE",
-    "chicago bulls|patrick williams": "AVAILABLE",
+    "chicago bulls|patrick williams": "PROBABLE",
     "golden state warriors|draymond green": "OUT",
     "golden state warriors|al horford": "OUT",
     "new york knicks|jose alvarado": "AVAILABLE",
@@ -424,7 +658,7 @@
     "houston rockets|alperen sengun": "AVAILABLE",
     "oklahoma city thunder|alex caruso": "OUT",
     "oklahoma city thunder|ajay mitchell": "AVAILABLE",
-    "dallas mavericks|sergio de larrea": "QUESTIONABLE",
+    "dallas mavericks|sergio de larrea": "DOUBTFUL",
     "utah jazz|jaren jackson jr.": "QUESTIONABLE",
     "utah jazz|lauri markkanen": "QUESTIONABLE",
     "la clippers|rui hachimura": "OUT",
@@ -435,7 +669,7 @@
     "cleveland cavaliers|meleek thomas": "QUESTIONABLE",
     "cleveland cavaliers|jaylon tyson": "AVAILABLE",
     "portland trail blazers|robert williams iii": "AVAILABLE",
-    "chicago bulls|jalen smith": "AVAILABLE",
+    "chicago bulls|jalen smith": "DOUBTFUL",
     "brooklyn nets|egor demin": "OUT",
     "cleveland cavaliers|tristan enaruna": "OUT",
     "new orleans pelicans|dejounte murray": "OUT",
@@ -511,11 +745,11 @@
     "chicago bulls|jaylin sellers": "OUT",
     "minnesota timberwolves|joan beringer": "OUT",
     "sacramento kings|jonathan mogbo": "OUT",
-    "chicago bulls|norman powell": "OUT",
+    "chicago bulls|norman powell": "QUESTIONABLE",
     "utah jazz|keyonte george": "AVAILABLE",
     "milwaukee bucks|gary trent jr.": "PROBABLE",
     "sacramento kings|domantas sabonis": "AVAILABLE",
-    "charlotte hornets|brandon miller": "AVAILABLE",
+    "charlotte hornets|brandon miller": "PROBABLE",
     "memphis grizzlies|richie saunders": "OUT",
     "denver nuggets|christian braun": "QUESTIONABLE",
     "denver nuggets|aaron gordon": "PROBABLE",
@@ -546,7 +780,7 @@
     "miami heat|klay thompson": "AVAILABLE",
     "new orleans pelicans|bryce mcgowens": "OUT",
     "sacramento kings|alex karaban": "OUT",
-    "denver nuggets|daron holmes ii": "AVAILABLE",
+    "denver nuggets|daron holmes ii": "OUT",
     "denver nuggets|ryan nembhard": "OUT",
     "denver nuggets|cam whitmore": "OUT",
     "cleveland cavaliers|james harden": "QUESTIONABLE",
@@ -570,10 +804,10 @@
     "la clippers|jalen pickett": "OUT",
     "charlotte hornets|grayson allen": "AVAILABLE",
     "miami heat|bam adebayo": "AVAILABLE",
-    "atlanta hawks|rafael castro": "QUESTIONABLE",
+    "atlanta hawks|rafael castro": "DOUBTFUL",
     "atlanta hawks|cj mccollum": "OUT",
     "dallas mavericks|walter clayton jr.": "QUESTIONABLE",
-    "dallas mavericks|tobi lawal": "OUT",
+    "dallas mavericks|tobi lawal": "DOUBTFUL",
     "cleveland cavaliers|ernest udeh jr.": "OUT",
     "toronto raptors|rj barrett": "QUESTIONABLE",
     "philadelphia 76ers|tyrese maxey": "AVAILABLE",
@@ -584,7 +818,7 @@
     "milwaukee bucks|kyle kuzma": "AVAILABLE",
     "toronto raptors|jaden bradley": "OUT",
     "utah jazz|jonas aidoo": "OUT",
-    "denver nuggets|bryce hopkins": "AVAILABLE",
+    "denver nuggets|bryce hopkins": "OUT",
     "new york knicks|og anunoby": "QUESTIONABLE",
     "new york knicks|jordan clarkson": "OUT",
     "dallas mavericks|p.j. washington": "OUT",
@@ -665,54 +899,22 @@
     "toronto raptors|jamison battle": "OUT",
     "minnesota timberwolves|bones hyland": "AVAILABLE",
     "philadelphia 76ers|labaron philon jr.": "AVAILABLE",
-    "denver nuggets|kris dunn": "QUESTIONABLE",
-    "denver nuggets|rui hachimura": "QUESTIONABLE",
-    "denver nuggets|derrick jones jr.": "QUESTIONABLE",
+    "denver nuggets|kris dunn": "AVAILABLE",
+    "denver nuggets|rui hachimura": "AVAILABLE",
+    "denver nuggets|derrick jones jr.": "AVAILABLE",
     "chicago bulls|drew peterson": "OUT",
     "washington wizards|john ukomadu": "OUT",
     "boston celtics|baylor scheierman": "OUT",
     "la clippers|aaron gordon": "OUT",
     "la clippers|zeke nnaji": "OUT",
-    "orlando magic|wendell carter jr.": "OUT",
+    "orlando magic|wendell carter jr.": "QUESTIONABLE",
     "miami heat|davion mitchell": "OUT",
     "milwaukee bucks|caris levert": "OUT",
     "new york knicks|landry shamet": "OUT",
-    "denver nuggets|trevon brazile": "OUT"
+    "denver nuggets|trevon brazile": "OUT",
+    "chicago bulls|tre jones": "QUESTIONABLE"
   },
   "events": [
-    {
-      "event_id": "10fb7275ee3eba44e4:OUT",
-      "previous": "QUESTIONABLE",
-      "game_date": "2026-11-27",
-      "matchup": "MIA@NYK",
-      "team": "New York Knicks",
-      "player": "Andre Drummond",
-      "status": "OUT",
-      "reason": "Injury/Illness - Concussion Protocol",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-27_03_00PM.pdf"
-    },
-    {
-      "event_id": "b1375fa371cae31726:OUT",
-      "previous": "QUESTIONABLE",
-      "game_date": "2026-11-27",
-      "matchup": "MIA@NYK",
-      "team": "New York Knicks",
-      "player": "Miles McBride",
-      "status": "OUT",
-      "reason": "Injury/Illness - Left Athletic Pubalgia",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-27_03_00PM.pdf"
-    },
-    {
-      "event_id": "8e30e49dab57770f58:OUT",
-      "previous": "NOT LISTED",
-      "game_date": "2026-11-27",
-      "matchup": "MIL@DET",
-      "team": "Milwaukee Bucks",
-      "player": "Kasparas Jakucionis",
-      "status": "OUT",
-      "reason": "Tenosynovitis",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-27_03_00PM.pdf"
-    },
     {
       "event_id": "571b980f9c59a01030:OUT",
       "previous": "QUESTIONABLE",
@@ -2879,14 +3081,47 @@
       "status": "OUT",
       "reason": "Injury/Illness - Right Thumb Sprain",
       "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_11_45PM.pdf"
+    },
+    {
+      "event_id": "bc2f16a13b9096d80e:OUT",
+      "previous": "DOUBTFUL",
+      "game_date": "2026-12-19",
+      "matchup": "CHI@DAL",
+      "team": "Dallas Mavericks",
+      "player": "Tarik Biberovic",
+      "status": "OUT",
+      "reason": "Injury/Illness - Right Heel Bursitis",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    {
+      "event_id": "df4172bba4610f77da:OUT",
+      "previous": "AVAILABLE",
+      "game_date": "2026-12-19",
+      "matchup": "LAL@DEN",
+      "team": "Denver Nuggets",
+      "player": "DaRon Holmes II",
+      "status": "OUT",
+      "reason": "G League - On Assignment",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
+    },
+    {
+      "event_id": "2bc566f6c201ac1cf3:OUT",
+      "previous": "AVAILABLE",
+      "game_date": "2026-12-19",
+      "matchup": "LAL@DEN",
+      "team": "Denver Nuggets",
+      "player": "Bryce Hopkins",
+      "status": "OUT",
+      "reason": "G League - Two-Way",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf"
     }
   ],
   "pending": [],
   "metadata": {
-    "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_30AM.pdf",
-    "report_at": "2026-12-19T10:30:00-05:00",
-    "fetched_at": "2026-12-19T15:36:36.320269+00:00",
-    "count": 26,
+    "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf",
+    "report_at": "2026-12-19T14:15:00-05:00",
+    "fetched_at": "2026-12-19T19:18:40.866005+00:00",
+    "count": 52,
     "state": "ready"
   }
 }
