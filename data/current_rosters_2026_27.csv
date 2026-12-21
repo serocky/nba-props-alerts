@@ -197,6 +197,7 @@ HOU,Tari Eason,4433192,F,active,2027,https://site.api.espn.com/apis/site/v2/spor
 IND,Aaron Nesmith,4396909,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/11/roster?season=2027
 IND,Andrew Nembhard,4395712,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/11/roster?season=2027
 IND,Ben Sheppard,4433076,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/11/roster?season=2027
+IND,Blake Wesley,4683935,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/11/roster?season=2027
 IND,Braden Smith,5105854,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/11/roster?season=2027
 IND,Ivica Zubac,4017837,C,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/11/roster?season=2027
 IND,Jalen Slawson,4398207,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/11/roster?season=2027
@@ -213,7 +214,6 @@ IND,T.J. McConnell,2530530,G,active,2027,https://site.api.espn.com/apis/site/v2/
 IND,Tyrese Haliburton,4396993,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/11/roster?season=2027
 LAC,Aaron Gordon,3064290,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/12/roster?season=2027
 LAC,Baba Miller,5075626,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/12/roster?season=2027
-LAC,Blake Wesley,4683935,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/12/roster?season=2027
 LAC,Bradley Beal,6580,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/12/roster?season=2027
 LAC,Brandon Ingram,3913176,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/12/roster?season=2027
 LAC,Brook Lopez,3448,C,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/12/roster?season=2027
@@ -492,6 +492,7 @@ TOR,Nate Bittle,4432586,C,active,2027,https://site.api.espn.com/apis/site/v2/spo
 TOR,RJ Barrett,4395625,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/roster?season=2027
 TOR,Scottie Barnes,4433134,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/roster?season=2027
 TOR,Trayce Jackson-Davis,4431684,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/roster?season=2027
+TOR,Tyreke Key,4279143,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/roster?season=2027
 UTA,Ace Bailey,4873138,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
 UTA,Brice Sensabaugh,5105839,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
 UTA,Cam Thomas,4432174,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
