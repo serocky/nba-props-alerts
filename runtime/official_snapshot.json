@@ -8,7 +8,7 @@
       "player": "Andrew Wiggins",
       "status": "AVAILABLE",
       "reason": "Injury/Illness - Low Back Spasms",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|mia@bos|boston celtics|amari williams": {
       "game_date": "2026-12-25",
@@ -17,16 +17,16 @@
       "player": "Amari Williams",
       "status": "OUT",
       "reason": "Extraction",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|phi@lal|philadelphia 76ers|adem bona": {
       "game_date": "2026-12-25",
       "matchup": "PHI@LAL",
       "team": "Philadelphia 76ers",
       "player": "Adem Bona",
-      "status": "PROBABLE",
+      "status": "AVAILABLE",
       "reason": "Tightness / Soreness",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|phi@lal|philadelphia 76ers|joel embiid": {
       "game_date": "2026-12-25",
@@ -35,7 +35,7 @@
       "player": "Joel Embiid",
       "status": "OUT",
       "reason": "Sprain/Bone Bruise",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|phi@lal|philadelphia 76ers|ariel hukporti": {
       "game_date": "2026-12-25",
@@ -44,7 +44,7 @@
       "player": "Ariel Hukporti",
       "status": "OUT",
       "reason": "Rupture / Tear",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|phi@lal|philadelphia 76ers|lebron james": {
       "game_date": "2026-12-25",
@@ -53,7 +53,7 @@
       "player": "LeBron James",
       "status": "PROBABLE",
       "reason": "Management",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|phi@lal|los angeles lakers|luka doncic": {
       "game_date": "2026-12-25",
@@ -62,7 +62,7 @@
       "player": "Luka Doncic",
       "status": "OUT",
       "reason": "Contusion",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|phi@lal|los angeles lakers|quentin grimes": {
       "game_date": "2026-12-25",
@@ -71,7 +71,7 @@
       "player": "Quentin Grimes",
       "status": "AVAILABLE",
       "reason": "Injury/Illness - Right Finger Splint",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|phi@lal|los angeles lakers|adou thiero": {
       "game_date": "2026-12-25",
@@ -80,7 +80,7 @@
       "player": "Adou Thiero",
       "status": "AVAILABLE",
       "reason": "Injury/Illness - Face Mask",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|okc@min|oklahoma city thunder|chet holmgren": {
       "game_date": "2026-12-25",
@@ -89,7 +89,7 @@
       "player": "Chet Holmgren",
       "status": "OUT",
       "reason": "Recovery",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|okc@min|oklahoma city thunder|ajay mitchell": {
       "game_date": "2026-12-25",
@@ -98,7 +98,7 @@
       "player": "Ajay Mitchell",
       "status": "OUT",
       "reason": "MCL",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|okc@min|oklahoma city thunder|thomas sorber": {
       "game_date": "2026-12-25",
@@ -107,7 +107,7 @@
       "player": "Thomas Sorber",
       "status": "OUT",
       "reason": "Injury/Illness - Right Knee Surgery",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|okc@min|oklahoma city thunder|cason wallace": {
       "game_date": "2026-12-25",
@@ -116,7 +116,7 @@
       "player": "Cason Wallace",
       "status": "OUT",
       "reason": "Injury/Illness - Left Shoulder Surgery",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|okc@min|oklahoma city thunder|jalen williams": {
       "game_date": "2026-12-25",
@@ -125,7 +125,7 @@
       "player": "Jalen Williams",
       "status": "OUT",
       "reason": "Injury/Illness - Left Ankle Surgery",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|okc@min|oklahoma city thunder|jaylin williams": {
       "game_date": "2026-12-25",
@@ -134,7 +134,7 @@
       "player": "Jaylin Williams",
       "status": "OUT",
       "reason": "Injury/Illness - Illness",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|okc@min|minnesota timberwolves|joan beringer": {
       "game_date": "2026-12-25",
@@ -143,7 +143,7 @@
       "player": "Joan Beringer",
       "status": "OUT",
       "reason": "Injury/Illness - Left Knee Sprain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|okc@min|minnesota timberwolves|donte divincenzo": {
       "game_date": "2026-12-25",
@@ -152,7 +152,7 @@
       "player": "Donte DiVincenzo",
       "status": "QUESTIONABLE",
       "reason": "Repair / Surgery",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|okc@min|minnesota timberwolves|anthony edwards": {
       "game_date": "2026-12-25",
@@ -161,7 +161,7 @@
       "player": "Anthony Edwards",
       "status": "OUT",
       "reason": "Arthroscopy",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|okc@min|minnesota timberwolves|bones hyland": {
       "game_date": "2026-12-25",
@@ -170,16 +170,16 @@
       "player": "Bones Hyland",
       "status": "OUT",
       "reason": "Injury/Illness - Right Ankle Sprain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|okc@min|minnesota timberwolves|jonathan kuminga": {
       "game_date": "2026-12-25",
       "matchup": "OKC@MIN",
       "team": "Minnesota Timberwolves",
       "player": "Jonathan Kuminga",
-      "status": "QUESTIONABLE",
+      "status": "OUT",
       "reason": "Injury Management",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|okc@min|minnesota timberwolves|terrence shannon jr": {
       "game_date": "2026-12-25",
@@ -188,7 +188,7 @@
       "player": "Terrence Shannon Jr",
       "status": "OUT",
       "reason": "Injury/Illness - Left Wrist Contusion",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|den@gsw|denver nuggets|trevon brazile": {
       "game_date": "2026-12-25",
@@ -197,7 +197,7 @@
       "player": "Trevon Brazile",
       "status": "OUT",
       "reason": "Injury/Illness - Right Thumb Sprain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|den@gsw|denver nuggets|demar derozan": {
       "game_date": "2026-12-25",
@@ -206,7 +206,16 @@
       "player": "DeMar DeRozan",
       "status": "OUT",
       "reason": "Personal Reasons",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
+    },
+    "2026-12-25|den@gsw|denver nuggets|rui hachimura": {
+      "game_date": "2026-12-25",
+      "matchup": "DEN@GSW",
+      "team": "Denver Nuggets",
+      "player": "Rui Hachimura",
+      "status": "OUT",
+      "reason": "Injury/Illness - Illness",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|den@gsw|denver nuggets|spencer jones": {
       "game_date": "2026-12-25",
@@ -215,7 +224,7 @@
       "player": "Spencer Jones",
       "status": "OUT",
       "reason": "Injury/Illness - Left Thumb Sprain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|den@gsw|golden state warriors|jimmy butler iii": {
       "game_date": "2026-12-25",
@@ -224,7 +233,7 @@
       "player": "Jimmy Butler III",
       "status": "OUT",
       "reason": "Surgery",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|den@gsw|golden state warriors|stephen curry": {
       "game_date": "2026-12-25",
@@ -233,7 +242,7 @@
       "player": "Stephen Curry",
       "status": "QUESTIONABLE",
       "reason": "Management",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|den@gsw|golden state warriors|draymond green": {
       "game_date": "2026-12-25",
@@ -242,7 +251,7 @@
       "player": "Draymond Green",
       "status": "PROBABLE",
       "reason": "Management",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|den@gsw|golden state warriors|de'anthony melton": {
       "game_date": "2026-12-25",
@@ -250,8 +259,8 @@
       "team": "Golden State Warriors",
       "player": "De'Anthony Melton",
       "status": "OUT",
-      "reason": "Injury/Illness - Left Knee Injury",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "reason": "Management",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|den@gsw|golden state warriors|moses moody": {
       "game_date": "2026-12-25",
@@ -260,7 +269,7 @@
       "player": "Moses Moody",
       "status": "OUT",
       "reason": "Repair / Surgery",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|den@gsw|golden state warriors|kristaps porzingis": {
       "game_date": "2026-12-25",
@@ -269,7 +278,7 @@
       "player": "Kristaps Porzingis",
       "status": "OUT",
       "reason": "Not With Team",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|sas@nyk|san antonio spurs|de'aaron fox": {
       "game_date": "2026-12-25",
@@ -278,7 +287,7 @@
       "player": "De'Aaron Fox",
       "status": "OUT",
       "reason": "Injury/Illness - Right Hamstring Strain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|sas@nyk|san antonio spurs|keldon johnson": {
       "game_date": "2026-12-25",
@@ -287,7 +296,7 @@
       "player": "Keldon Johnson",
       "status": "OUT",
       "reason": "Injury/Illness - Right Hamstring Strain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|sas@nyk|san antonio spurs|jayden quaintance": {
       "game_date": "2026-12-25",
@@ -296,7 +305,7 @@
       "player": "Jayden Quaintance",
       "status": "OUT",
       "reason": "Injury/Illness - Right Knee Surgery",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|sas@nyk|new york knicks|jordan clarkson": {
       "game_date": "2026-12-25",
@@ -305,7 +314,7 @@
       "player": "Jordan Clarkson",
       "status": "AVAILABLE",
       "reason": "Injury/Illness - Right Plantar Fasciitis",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|sas@nyk|new york knicks|mohamed diawara": {
       "game_date": "2026-12-25",
@@ -314,7 +323,7 @@
       "player": "Mohamed Diawara",
       "status": "OUT",
       "reason": "Injury/Illness - Left Calf Strain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|sas@nyk|new york knicks|miles mcbride": {
       "game_date": "2026-12-25",
@@ -323,7 +332,7 @@
       "player": "Miles McBride",
       "status": "OUT",
       "reason": "Injury/Illness - Left Athletic Pubalgia",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     },
     "2026-12-25|sas@nyk|new york knicks|landry shamet": {
       "game_date": "2026-12-25",
@@ -332,7 +341,7 @@
       "player": "Landry Shamet",
       "status": "OUT",
       "reason": "Injury/Illness - Right Calf Strain",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf"
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     }
   },
   "by_person": {
@@ -342,7 +351,7 @@
     "detroit pistons|ugonna onyenso": "OUT",
     "detroit pistons|taurean prince": "OUT",
     "philadelphia 76ers|dominick barlow": "AVAILABLE",
-    "philadelphia 76ers|adem bona": "PROBABLE",
+    "philadelphia 76ers|adem bona": "AVAILABLE",
     "philadelphia 76ers|tacko fall": "AVAILABLE",
     "philadelphia 76ers|ariel hukporti": "OUT",
     "philadelphia 76ers|anfernee simons": "AVAILABLE",
@@ -665,7 +674,7 @@
     "phoenix suns|ryan dunn": "AVAILABLE",
     "detroit pistons|ronald holland ii": "AVAILABLE",
     "detroit pistons|duncan robinson": "OUT",
-    "minnesota timberwolves|jonathan kuminga": "QUESTIONABLE",
+    "minnesota timberwolves|jonathan kuminga": "OUT",
     "la clippers|jalen pickett": "OUT",
     "charlotte hornets|grayson allen": "AVAILABLE",
     "miami heat|bam adebayo": "AVAILABLE",
@@ -765,7 +774,7 @@
     "minnesota timberwolves|bones hyland": "OUT",
     "philadelphia 76ers|labaron philon jr.": "AVAILABLE",
     "denver nuggets|kris dunn": "AVAILABLE",
-    "denver nuggets|rui hachimura": "AVAILABLE",
+    "denver nuggets|rui hachimura": "OUT",
     "denver nuggets|derrick jones jr.": "AVAILABLE",
     "chicago bulls|drew peterson": "OUT",
     "washington wizards|john ukomadu": "OUT",
@@ -795,28 +804,6 @@
     "orlando magic|jase richardson": "OUT"
   },
   "events": [
-    {
-      "event_id": "8626645c7e5839dcc4:OUT",
-      "previous": "QUESTIONABLE",
-      "game_date": "2026-12-06",
-      "matchup": "WAS@NYK",
-      "team": "New York Knicks",
-      "player": "OG Anunoby",
-      "status": "OUT",
-      "reason": "Tightness",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_06_15PM.pdf"
-    },
-    {
-      "event_id": "ca6e2c7c0365eb7cbd:OUT",
-      "previous": "NOT LISTED",
-      "game_date": "2026-12-06",
-      "matchup": "LAC@MIN",
-      "team": "Minnesota Timberwolves",
-      "player": "Jaden McDaniels",
-      "status": "OUT",
-      "reason": "Injury/Illness - Illness",
-      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_06_15PM.pdf"
-    },
     {
       "event_id": "3ec6abb782827d3381:OUT",
       "previous": "PROBABLE",
@@ -2994,14 +2981,36 @@
       "status": "OUT",
       "reason": "Personal Reasons",
       "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_08_15PM.pdf"
+    },
+    {
+      "event_id": "c2fa41c20e4d35af23:OUT",
+      "previous": "QUESTIONABLE",
+      "game_date": "2026-12-25",
+      "matchup": "OKC@MIN",
+      "team": "Minnesota Timberwolves",
+      "player": "Jonathan Kuminga",
+      "status": "OUT",
+      "reason": "Injury Management",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
+    },
+    {
+      "event_id": "e4660c3588e3cd879d:OUT",
+      "previous": "AVAILABLE",
+      "game_date": "2026-12-25",
+      "matchup": "DEN@GSW",
+      "team": "Denver Nuggets",
+      "player": "Rui Hachimura",
+      "status": "OUT",
+      "reason": "Injury/Illness - Illness",
+      "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf"
     }
   ],
   "pending": [],
   "metadata": {
-    "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_30AM.pdf",
-    "report_at": "2026-12-25T10:30:00-05:00",
-    "fetched_at": "2026-12-25T15:38:03.834842+00:00",
-    "count": 37,
+    "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_45PM.pdf",
+    "report_at": "2026-12-25T15:45:00-05:00",
+    "fetched_at": "2026-12-25T20:52:34.762000+00:00",
+    "count": 38,
     "state": "ready"
   }
 }
