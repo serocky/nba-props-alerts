@@ -73,7 +73,6 @@ CHA,Tidjane Salaun,5211176,F,active,2027,https://site.api.espn.com/apis/site/v2/
 CHI,Buddy Hield,2990984,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/4/roster?season=2027
 CHI,Caleb Wilson,5095151,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/4/roster?season=2027
 CHI,Dailyn Swain,4848625,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/4/roster?season=2027
-CHI,Drew Peterson,4397689,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/4/roster?season=2027
 CHI,Isaac Okoro,4432822,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/4/roster?season=2027
 CHI,Jalen Smith,4397189,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/4/roster?season=2027
 CHI,Jaylin Sellers,4898010,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/4/roster?season=2027
@@ -493,6 +492,7 @@ TOR,Tyreke Key,4279143,G,active,2027,https://site.api.espn.com/apis/site/v2/spor
 UTA,Ace Bailey,4873138,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
 UTA,Brice Sensabaugh,5105839,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
 UTA,Cam Thomas,4432174,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
+UTA,Chucky Hepburn,4590360,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
 UTA,Darryn Peterson,5041955,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
 UTA,Harrison Ingram,4433618,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
 UTA,Isaiah Collier,4683766,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
@@ -503,7 +503,6 @@ UTA,Josh Green,4432811,G,active,2027,https://site.api.espn.com/apis/site/v2/spor
 UTA,Josh Okogie,4065663,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
 UTA,Jusuf Nurkic,3102530,C,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
 UTA,Keyonte George,4433627,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
-UTA,Kobe Bufkin,4683736,G,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
 UTA,Kyle Filipowski,4684793,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
 UTA,Lauri Markkanen,4066336,F,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
 UTA,Mo Bamba,4277919,C,active,2027,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster?season=2027
